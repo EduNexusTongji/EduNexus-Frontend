@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-color: #c41230;
+  --primary-hover: #a00f27;
+  --sidebar-bg: #2d3b45;
+  --sidebar-hover: #394b5a;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --border-color: #ddd;
+  --bg-light: #f5f5f5;
+}
