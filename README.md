@@ -55,7 +55,7 @@ npm run preview
 
 ## 📁 项目结构
 
-```
+```plaintext
 edunexus-frontend/
 ├── src/
 │   ├── api/              # API 调用
@@ -89,9 +89,10 @@ edunexus-frontend/
 
 ## 🔌 API 接口
 
-前端通过 Nginx 网关 (http://localhost:1001) 访问后端微服务：
+前端通过 Nginx 网关 (<http://localhost:1001>) 访问后端微服务：
 
 ### 用户服务 (8080)
+
 - `POST /api/users/auth/register` - 注册
 - `GET /api/users/auth/check-username` - 检查用户名
 - `GET /api/users/auth/check-email` - 检查邮箱
@@ -99,6 +100,7 @@ edunexus-frontend/
 - `GET /api/users/:id` - 获取用户详情
 
 ### 课程服务 (8082)
+
 - `GET /api/courses` - 获取所有课程
 - `POST /api/courses` - 创建课程
 - `GET /api/courses/:id` - 获取课程详情
@@ -106,35 +108,42 @@ edunexus-frontend/
 - `DELETE /api/courses/:id` - 删除课程
 
 ### 作业服务 (8083)
+
 - `GET /api/v1/assignments` - 获取作业列表
 - `POST /api/v1/assignments` - 创建作业
 
 ### 通知服务 (8081)
+
 - `GET /api/notifications` - 获取通知列表
 
 ## 🎨 主要页面
 
 ### 登录页面 (`/login`)
+
 - 用户名/邮箱登录
 - 记住我功能
 - 跳转到注册页
 
 ### 注册页面 (`/register`)
+
 - 用户信息填写
 - 实时验证用户名和邮箱
 - 角色选择（学生/教师）
 
 ### 主界面 (`/dashboard`)
+
 - 侧边栏导航
 - 顶部用户信息和搜索
 - 响应式布局
 
 ### 课程页面 (`/dashboard/courses`)
+
 - 课程卡片展示
 - 创建课程（教师）
 - 点击进入课程详情
 
 ### 课程详情 (`/dashboard/courses/:id`)
+
 - 课程信息
 - 公告、作业、资料、成绩标签页
 
